@@ -1,5 +1,5 @@
-// アプリを更新したら、この番号を上げる（例: calc-v2）
-const CACHE = 'calc-v1';
+// アプリを更新したら、この番号を上げる（例: calc-v3）
+const CACHE = 'calc-v2';
 const FILES = ['./', 'index.html', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
